@@ -1,0 +1,5 @@
+{
+  "name": "Indic Language Translator",
+  "description": "A web-based translation tool for converting text between English and various regional Indian languages, leveraging advanced AI models to bridge linguistic divides.",
+  "requestFramePermissions": []
+}
